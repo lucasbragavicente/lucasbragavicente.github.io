@@ -145,6 +145,7 @@
             <nav class="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-wider text-[#888888]">
                 <a href="#experiencia" class="hover:text-white transition-colors" data-i18n="nav_exp">Experiência</a>
                 <a href="#projetos" class="hover:text-white transition-colors" data-i18n="nav_proj">Projetos</a>
+                <a href="#publicacoes" class="hover:text-white transition-colors" data-i18n="nav_pub">Publicações</a>
                 <a href="#formacao" class="hover:text-white transition-colors" data-i18n="nav_edu">Formação</a>
                 <a href="#competencias" class="hover:text-white transition-colors" data-i18n="nav_skills">Competências</a>
             </nav>
@@ -407,11 +408,56 @@
             </div>
         </section>
 
-        <!-- 4. FORMAÇÃO ACADÊMICA & CERTIFICAÇÕES -->
+        <!-- 4. PUBLICAÇÕES -->
+        <section id="publicacoes" class="py-16 sm:py-24 border-b border-[#333333] print-spacing">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 print-grid-reset">
+                <div class="md:col-span-3 mb-6 md:mb-0">
+                    <span class="text-xs font-mono uppercase tracking-widest text-[#888888] block mb-2" data-i18n="sec_pub_num">04 / Produção Acadêmica</span>
+                    <h2 class="text-2xl font-semibold tracking-tight text-white" data-i18n="sec_pub_title">Publicações</h2>
+                </div>
+
+                <div class="md:col-span-9">
+                    <article class="border border-[#333333] rounded-xl p-6 sm:p-8 bg-[#0A0A0A] page-break-inside-avoid">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                            <span class="text-xs font-mono uppercase tracking-wider text-neutral-400" data-i18n="pub_tag">Artigo Acadêmico • Gestão de Riscos</span>
+                            <span class="font-mono text-xs text-[#888888]" data-i18n="pub_meta">2026 • 7 páginas • PDF</span>
+                        </div>
+                        <h3 class="text-lg sm:text-xl font-medium text-white leading-snug mb-2" data-i18n="pub_title">
+                            A Importância da Rastreabilidade e da Governança em Projetos de Pesquisa e Desenvolvimento (P&D): Controles, Gestão de Projetos e Redução do Risco de Glosa
+                        </h3>
+                        <p class="text-xs font-mono text-neutral-400 mb-5" data-i18n="pub_venue">
+                            Pós-Graduação em Gestão de Projetos • Universidade Presbiteriana Mackenzie
+                        </p>
+                        <p class="text-sm sm:text-base text-neutral-300 leading-relaxed font-light mb-6" data-i18n="pub_desc">
+                            Analisa como a falta de rastreabilidade das informações de projetos de P&D (horas, dispêndios, evidências técnicas e mudanças de escopo) aumenta o esforço de consolidação e o risco de glosa. Propõe integrar ferramentas de gestão de projetos, timesheet, repositórios de evidências e sistemas financeiros desde o início do projeto, com a gestão de projetos como elemento integrador.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-2.5 py-1 text-[11px] font-mono border border-[#333333] rounded text-neutral-400">Rastreabilidade</span>
+                            <span class="px-2.5 py-1 text-[11px] font-mono border border-[#333333] rounded text-neutral-400">Governança de P&D</span>
+                            <span class="px-2.5 py-1 text-[11px] font-mono border border-[#333333] rounded text-neutral-400">Lei do Bem</span>
+                            <span class="px-2.5 py-1 text-[11px] font-mono border border-[#333333] rounded text-neutral-400">Risco de Glosa</span>
+                            <span class="px-2.5 py-1 text-[11px] font-mono border border-[#333333] rounded text-neutral-400">Gestão de Projetos</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-3 pt-5 border-t border-[#333333] no-print">
+                            <a href="docs/artigo-rastreabilidade-governanca-pd.pdf" target="_blank" rel="noopener" class="px-4 py-2.5 bg-white text-black text-xs font-mono uppercase tracking-wider font-medium rounded-lg hover:bg-neutral-200 transition-colors flex items-center gap-2">
+                                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                                <span data-i18n="pub_read">Ler artigo</span>
+                            </a>
+                            <a href="docs/artigo-rastreabilidade-governanca-pd.pdf" download class="px-4 py-2.5 border border-[#333333] rounded-lg text-xs font-mono uppercase tracking-wider text-neutral-300 hover:text-white hover:border-white transition-all flex items-center gap-2">
+                                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                                <span data-i18n="pub_download">Baixar PDF</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. FORMAÇÃO ACADÊMICA & CERTIFICAÇÕES -->
         <section id="formacao" class="py-16 sm:py-24 border-b border-[#333333] print-spacing">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-10 print-grid-reset">
                 <div class="md:col-span-3 mb-6 md:mb-0">
-                    <span class="text-xs font-mono uppercase tracking-widest text-[#888888] block mb-2" data-i18n="sec_edu_num">04 / Credenciais</span>
+                    <span class="text-xs font-mono uppercase tracking-widest text-[#888888] block mb-2" data-i18n="sec_edu_num">05 / Credenciais</span>
                     <h2 class="text-2xl font-semibold tracking-tight text-white" data-i18n="sec_edu_title">Formação & Certificações</h2>
                 </div>
 
@@ -493,11 +539,11 @@
             </div>
         </section>
 
-        <!-- 5. COMPETÊNCIAS COM FILTRO INTERATIVO -->
+        <!-- 6. COMPETÊNCIAS COM FILTRO INTERATIVO -->
         <section id="competencias" class="pt-16 sm:pt-24">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-10 print-grid-reset">
                 <div class="md:col-span-3 mb-6 md:mb-0">
-                    <span class="text-xs font-mono uppercase tracking-widest text-[#888888] block mb-2" data-i18n="sec_skills_num">05 / Matriz Técnica</span>
+                    <span class="text-xs font-mono uppercase tracking-widest text-[#888888] block mb-2" data-i18n="sec_skills_num">06 / Matriz Técnica</span>
                     <h2 class="text-2xl font-semibold tracking-tight text-white mb-6" data-i18n="sec_skills_title">Competências</h2>
 
                     <!-- Botões de Filtro Interativo -->
@@ -624,6 +670,7 @@
             pt: {
                 nav_exp: "Experiência",
                 nav_proj: "Projetos",
+                nav_pub: "Publicações",
                 nav_edu: "Formação",
                 nav_skills: "Competências",
                 btn_pdf: "Salvar PDF",
@@ -653,7 +700,16 @@
                 proj2_title: "Monitoramento Automatizado MCTI",
                 proj2_short: "Pipeline automatizado em Python e GitHub Actions para web scraping periódico e disparo de alertas por e-mail sobre novas publicações de lotes e pareceres da Lei do Bem no portal oficial do MCTI.",
                 proj3_short: "Estúdio de design web e prototipação de interfaces digitais de alta performance, unindo sistemas de design no Figma com desenvolvimento front-end moderno em React e Tailwind CSS.",
-                sec_edu_num: "04 / Credenciais",
+                sec_pub_num: "04 / Produção Acadêmica",
+                sec_pub_title: "Publicações",
+                pub_tag: "Artigo Acadêmico • Gestão de Riscos",
+                pub_meta: "2026 • 7 páginas • PDF",
+                pub_title: "A Importância da Rastreabilidade e da Governança em Projetos de Pesquisa e Desenvolvimento (P&D): Controles, Gestão de Projetos e Redução do Risco de Glosa",
+                pub_venue: "Pós-Graduação em Gestão de Projetos • Universidade Presbiteriana Mackenzie",
+                pub_desc: "Analisa como a falta de rastreabilidade das informações de projetos de P&D (horas, dispêndios, evidências técnicas e mudanças de escopo) aumenta o esforço de consolidação e o risco de glosa. Propõe integrar ferramentas de gestão de projetos, timesheet, repositórios de evidências e sistemas financeiros desde o início do projeto, com a gestão de projetos como elemento integrador.",
+                pub_read: "Ler artigo",
+                pub_download: "Baixar PDF",
+                sec_edu_num: "05 / Credenciais",
                 sec_edu_title: "Formação & Certificações",
                 edu_tag: "Pós-Graduação Lato Sensu",
                 edu_status: "Fev 2026 – Em andamento",
@@ -662,7 +718,7 @@
                 edu2_status: "Jan 2013 – Jun 2015",
                 edu2_course: "Análise e Desenvolvimento de Sistemas",
                 cert_subtitle: "Certificações Profissionais",
-                sec_skills_num: "05 / Matriz Técnica",
+                sec_skills_num: "06 / Matriz Técnica",
                 sec_skills_title: "Competências",
                 filter_all: "Todas as Áreas (03)",
                 filter_inc: "Incentivos & Inovação",
@@ -679,6 +735,7 @@
             en: {
                 nav_exp: "Experience",
                 nav_proj: "Projects",
+                nav_pub: "Publications",
                 nav_edu: "Education",
                 nav_skills: "Skills",
                 btn_pdf: "Save PDF",
@@ -708,7 +765,16 @@
                 proj2_title: "Automated MCTI Monitoring",
                 proj2_short: "Automated pipeline built with Python and GitHub Actions for scheduled web scraping and email alerting regarding new Lei do Bem batch publications and official reviews on the MCTI portal.",
                 proj3_short: "Web design studio and high-performance digital interface prototyping, bridging Figma design systems with modern front-end engineering using React and Tailwind CSS.",
-                sec_edu_num: "04 / Credentials",
+                sec_pub_num: "04 / Academic Work",
+                sec_pub_title: "Publications",
+                pub_tag: "Academic Article • Risk Management",
+                pub_meta: "2026 • 7 pages • PDF • In Portuguese",
+                pub_title: "The Importance of Traceability and Governance in Research and Development (R&D) Projects: Controls, Project Management and Reduction of Disallowance Risk",
+                pub_venue: "Postgraduate Program in Project Management • Universidade Presbiteriana Mackenzie",
+                pub_desc: "Examines how the lack of traceability in R&D project information (hours, expenses, technical evidence and scope changes) increases consolidation effort and disallowance risk. Proposes integrating project management tools, timesheets, evidence repositories and financial systems from the start of a project, with project management as the integrating element. The full text is in Portuguese.",
+                pub_read: "Read article",
+                pub_download: "Download PDF",
+                sec_edu_num: "05 / Credentials",
                 sec_edu_title: "Education & Certifications",
                 edu_tag: "Postgraduate Degree (Lato Sensu)",
                 edu_status: "Feb 2026 – In Progress",
@@ -717,7 +783,7 @@
                 edu2_status: "Jan 2013 – Jun 2015",
                 edu2_course: "Systems Analysis and Development",
                 cert_subtitle: "Professional Certifications",
-                sec_skills_num: "05 / Technical Matrix",
+                sec_skills_num: "06 / Technical Matrix",
                 sec_skills_title: "Core Competencies",
                 filter_all: "All Areas (03)",
                 filter_inc: "Incentives & Innovation",
